@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>Book Appointment | Madukkakuzhy Dental Care </title>
-    <link href="img/clinic-logo.png" rel="icon">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
     <style>
         :root {
             --primary: #0d9488; /* Elegant Teal/Dental Green */
@@ -13,6 +13,50 @@
             --text-main: #1f2937;
             --text-muted: #6b7280;
             --border-color: #d1d5db;
+        }
+
+        /* Floating WhatsApp Widget */
+        .whatsapp-float {
+            position: fixed;
+            width: 58px;
+            height: 58px;
+            bottom: 30px;
+            left: 30px;
+            background-color: #25d366;
+            color: #FFF !important;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 32px;
+            box-shadow: 0px 4px 15px rgba(37, 211, 102, 0.45);
+            z-index: 9999;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none !important;
+            transition: all 0.3s ease-in-out;
+        }
+
+        .whatsapp-float:hover {
+            background-color: #1eb954;
+            color: #FFF !important;
+            transform: scale(1.1);
+            box-shadow: 0px 6px 20px rgba(37, 211, 102, 0.65);
+        }
+
+        .whatsapp-float-pulse {
+            animation: whatsapp-pulse 2s infinite;
+        }
+
+        @keyframes whatsapp-pulse {
+            0% {
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+            }
+            70% {
+                box-shadow: 0 0 0 16px rgba(37, 211, 102, 0);
+            }
+            100% {
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+            }
         }
 
         body { 
@@ -441,5 +485,11 @@ const firebaseConfig = {
         });
     </script>
 
-        </body>
+    <!-- Floating WhatsApp Widget -->
+    <a href="https://wa.me/916282606191?text=Hi%20Madukkakuzhy%20Dental%20Care%2C%20I%20would%20like%20to%20book%20an%20appointment."
+        class="whatsapp-float whatsapp-float-pulse" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    </body>
 </html>

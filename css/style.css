@@ -368,4 +368,48 @@ h6,
     color: #5E786B !important;
 }
 
+/* Floating WhatsApp Widget */
+.whatsapp-float {
+    position: fixed;
+    width: 58px;
+    height: 58px;
+    bottom: 30px;
+    left: 30px;
+    background-color: #25d366;
+    color: #FFF !important;
+    border-radius: 50px;
+    text-align: center;
+    font-size: 32px;
+    box-shadow: 0px 4px 15px rgba(37, 211, 102, 0.45);
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none !important;
+    transition: all 0.3s ease-in-out;
+}
+
+.whatsapp-float:hover {
+    background-color: #1eb954;
+    color: #FFF !important;
+    transform: scale(1.1);
+    box-shadow: 0px 6px 20px rgba(37, 211, 102, 0.65);
+}
+
+.whatsapp-float-pulse {
+    animation: whatsapp-pulse 2s infinite;
+}
+
+@keyframes whatsapp-pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+    }
+    70% {
+        box-shadow: 0 0 0 16px rgba(37, 211, 102, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+    }
+}
+
 
