@@ -1,10 +1,10 @@
 /********** Template CSS **********/
 :root {
-    --primary: #5E786B;
-    --secondary: #F57E57;
-    --light: #EEF9FF;
-    --dark: #2E3A34; 
-    --primary-overlay: rgba(94, 120, 107, 0.85);
+    --primary: #927C66;
+    --secondary: #E6DAC8;
+    --light: #F5F0E6;
+    --dark: #4A3C31;
+    --primary-overlay: rgba(122, 102, 82, 0.82);
 }
 
 h1,
@@ -31,29 +31,56 @@ h6,
     transition: .5s;
 }
 
-.btn-primary,
-.btn-secondary {
-    color: #FFFFFF;
-}
-
 .btn-primary {
+    color: #FFFFFF;
     background-color: var(--primary);
     border-color: var(--primary);
 }
 
 .btn-primary:hover {
-    background: var(--secondary);
-    border-color: var(--secondary);
+    color: #FFFFFF;
+    background-color: #76624F;
+    border-color: #76624F;
 }
 
 .btn-secondary {
+    color: var(--dark);
     background-color: var(--secondary);
     border-color: var(--secondary);
 }
 
 .btn-secondary:hover {
-    background: var(--primary);
+    color: #FFFFFF;
+    background-color: var(--primary);
     border-color: var(--primary);
+}
+
+.bg-primary {
+    background-color: var(--primary) !important;
+}
+
+.bg-secondary {
+    background-color: var(--secondary) !important;
+}
+
+.bg-light {
+    background-color: var(--light) !important;
+}
+
+.text-primary {
+    color: var(--primary) !important;
+}
+
+.text-secondary {
+    color: #A6907A !important;
+}
+
+.text-dark {
+    color: var(--dark) !important;
+}
+
+.border-primary {
+    border-color: var(--primary) !important;
 }
 
 .btn-square {
@@ -115,7 +142,8 @@ h6,
     font-family: 'Jost', sans-serif;
     padding: 35px 15px;
     font-size: 18px;
-    color: var(--dark); /* uses updated dark green */
+    color: var(--dark);
+    /* uses updated deep taupe */
     outline: none;
     transition: .5s;
 }
@@ -130,6 +158,7 @@ h6,
 }
 
 @media (max-width: 991.98px) {
+
     .navbar-light .navbar-nav .nav-link,
     .sticky-top.navbar-light .navbar-nav .nav-link {
         padding: 10px 0;
@@ -141,7 +170,8 @@ h6,
     left: 0;
     right: 0;
     bottom: 0;
-    background: var(--primary-overlay); /* ✅ Updated */
+    background: var(--primary-overlay);
+    /* ✅ Updated */
     z-index: 1;
 }
 
@@ -200,7 +230,7 @@ h6,
     height: 100%;
 }
 
-/* ✅ UPDATED GREEN OVERLAY INSTEAD OF BLUE */
+/* Warm taupe overlay */
 .hero-header {
     background: linear-gradient(var(--primary-overlay), var(--primary-overlay)), url(../img/carousel-1.jpg) center center no-repeat;
     background-size: cover;
@@ -212,7 +242,7 @@ h6,
 }
 
 .appointment-form {
-    background: rgba(94, 120, 107, .7);
+    background: rgba(146, 124, 102, .75);
 }
 
 .service-item img,
@@ -252,7 +282,7 @@ h6,
 }
 
 .offer-text {
-    background: rgba(94, 120, 107, .85);
+    background: rgba(146, 124, 102, .85);
 }
 
 .price-carousel .owl-nav {
@@ -297,7 +327,7 @@ h6,
 }
 
 .testimonial-carousel {
-    background: rgba(94, 120, 107, .85);
+    background: rgba(146, 124, 102, .85);
 }
 
 .testimonial-carousel .owl-nav {
@@ -346,26 +376,26 @@ h6,
     transform: scale(1.05);
 }
 
-/* Custom greenish white background for service cards */
+/* Custom warm beige background for service cards */
 .custom-bg-light {
-    background-color: #EAF1EC !important;
+    background-color: #F5F0E6 !important;
 }
 
-/* Optional: text dark shade to ensure readability */
+/* Text dark taupe shade to ensure readability */
 .custom-bg-light h5,
 .custom-bg-light .text-dark {
-    color: #2E3A34 !important;
+    color: #4A3C31 !important;
 }
 
 .dropdown-menu .dropdown-item.active,
 .dropdown-menu .dropdown-item:active {
-    background-color: #5E786B !important;
+    background-color: #927C66 !important;
     color: white !important;
 }
 
 
 .text-custom {
-    color: #5E786B !important;
+    color: #927C66 !important;
 }
 
 /* Floating WhatsApp Widget */
@@ -404,12 +434,12 @@ h6,
     0% {
         box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
     }
+
     70% {
         box-shadow: 0 0 0 16px rgba(37, 211, 102, 0);
     }
+
     100% {
         box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
     }
 }
-
-
